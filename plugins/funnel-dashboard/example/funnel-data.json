@@ -1,0 +1,409 @@
+{
+ "sample": true,
+ "updated": "21 December 2026",
+ "business": {
+  "name": "Wattlebird Buyers Agency",
+  "customer": "a couple buying their next family home, scared of overpaying at auction",
+  "customerWord": "client",
+  "currency": "AUD"
+ },
+ "scope": "People who came from Meta ads only.",
+ "minSample": 30,
+ "stages": [
+  {
+   "id": "seen",
+   "name": "Saw the ad",
+   "means": "Times your ads were shown. One person can see an ad more than once.",
+   "source": "Meta, impressions"
+  },
+  {
+   "id": "clicked",
+   "name": "Clicked",
+   "means": "Clicks from the ad to your page.",
+   "source": "Meta, link clicks",
+   "target": 0.01
+  },
+  {
+   "id": "details",
+   "name": "Gave details",
+   "means": "Someone left their name and number.",
+   "source": "HubSpot, new contacts from paid social",
+   "target": 0.08
+  },
+  {
+   "id": "booked",
+   "name": "Booked a call",
+   "means": "They picked a time. For Wattlebird that is a free 30 minute buying plan call.",
+   "source": "HubSpot, meetings by create date",
+   "target": 0.25
+  },
+  {
+   "id": "showed",
+   "name": "Turned up",
+   "means": "The call happened.",
+   "source": "HubSpot, meetings marked completed",
+   "target": 0.75
+  },
+  {
+   "id": "fit",
+   "name": "Right fit",
+   "means": "Their finance is sorted, they want to buy within six months, and you can help.",
+   "source": "HubSpot, contacts moved to sales qualified lead",
+   "target": 0.4
+  },
+  {
+   "id": "bought",
+   "name": "Signed",
+   "means": "They signed the agreement and paid the first half of the fee. They haven’t bought a home yet.",
+   "source": "HubSpot, deals won",
+   "target": 0.2
+  }
+ ],
+ "economics": {
+  "grossProfitPerClient": 15000,
+  "cashAtSigning": 15000,
+  "otherWeeklyCosts": 5625,
+  "maxAdSpendPerClient": 2500,
+  "targetReturn": 3,
+  "payments": [
+   {
+    "id": "first",
+    "name": "First half, when they sign",
+    "amount": 15000
+   },
+   {
+    "id": "second",
+    "name": "Second half, when they buy a home",
+    "amount": 15000,
+    "note": "From clients who signed earlier.",
+    "owing": {
+     "amount": 165000,
+     "people": 11,
+     "note": "Signed and still looking. It isn’t money in until they buy."
+    }
+   }
+  ]
+ },
+ "weeks": [
+  {
+   "start": "2026-09-28",
+   "spend": 5000,
+   "fees": 30000,
+   "paid": {
+    "first": 15000,
+    "second": 15000
+   },
+   "counts": {
+    "seen": 160000,
+    "clicked": 1580,
+    "details": 134,
+    "booked": 21,
+    "showed": 12,
+    "fit": 5,
+    "bought": 1
+   }
+  },
+  {
+   "start": "2026-10-05",
+   "spend": 5000,
+   "fees": 30000,
+   "paid": {
+    "first": 15000,
+    "second": 0
+   },
+   "counts": {
+    "seen": 163000,
+    "clicked": 1610,
+    "details": 138,
+    "booked": 22,
+    "showed": 13,
+    "fit": 5,
+    "bought": 1
+   }
+  },
+  {
+   "start": "2026-10-12",
+   "spend": 5200,
+   "fees": 0,
+   "paid": {
+    "first": 0,
+    "second": 15000
+   },
+   "counts": {
+    "seen": 168000,
+    "clicked": 1660,
+    "details": 141,
+    "booked": 21,
+    "showed": 12,
+    "fit": 4,
+    "bought": 0
+   }
+  },
+  {
+   "start": "2026-10-19",
+   "spend": 5200,
+   "fees": 30000,
+   "paid": {
+    "first": 15000,
+    "second": 0
+   },
+   "counts": {
+    "seen": 171000,
+    "clicked": 1690,
+    "details": 146,
+    "booked": 24,
+    "showed": 14,
+    "fit": 6,
+    "bought": 1
+   }
+  },
+  {
+   "start": "2026-10-26",
+   "spend": 5400,
+   "fees": 30000,
+   "paid": {
+    "first": 15000,
+    "second": 15000
+   },
+   "counts": {
+    "seen": 176000,
+    "clicked": 1750,
+    "details": 149,
+    "booked": 24,
+    "showed": 15,
+    "fit": 6,
+    "bought": 1
+   }
+  },
+  {
+   "start": "2026-11-02",
+   "spend": 5400,
+   "fees": 60000,
+   "paid": {
+    "first": 30000,
+    "second": 15000
+   },
+   "counts": {
+    "seen": 178000,
+    "clicked": 1770,
+    "details": 153,
+    "booked": 25,
+    "showed": 15,
+    "fit": 6,
+    "bought": 2
+   }
+  },
+  {
+   "start": "2026-11-09",
+   "spend": 5500,
+   "fees": 30000,
+   "paid": {
+    "first": 15000,
+    "second": 0
+   },
+   "counts": {
+    "seen": 180000,
+    "clicked": 1800,
+    "details": 152,
+    "booked": 24,
+    "showed": 14,
+    "fit": 5,
+    "bought": 1
+   }
+  },
+  {
+   "start": "2026-11-16",
+   "spend": 5500,
+   "fees": 30000,
+   "paid": {
+    "first": 15000,
+    "second": 15000
+   },
+   "counts": {
+    "seen": 183000,
+    "clicked": 1830,
+    "details": 158,
+    "booked": 26,
+    "showed": 16,
+    "fit": 7,
+    "bought": 1
+   }
+  },
+  {
+   "start": "2026-11-23",
+   "spend": 5625,
+   "fees": 30000,
+   "paid": {
+    "first": 15000,
+    "second": 0
+   },
+   "counts": {
+    "seen": 185000,
+    "clicked": 1850,
+    "details": 160,
+    "booked": 27,
+    "showed": 16,
+    "fit": 7,
+    "bought": 1
+   }
+  },
+  {
+   "start": "2026-11-30",
+   "spend": 5625,
+   "fees": 60000,
+   "paid": {
+    "first": 30000,
+    "second": 15000
+   },
+   "counts": {
+    "seen": 190000,
+    "clicked": 1900,
+    "details": 170,
+    "booked": 25,
+    "showed": 17,
+    "fit": 6,
+    "bought": 2
+   }
+  },
+  {
+   "start": "2026-12-07",
+   "spend": 5625,
+   "fees": 30000,
+   "paid": {
+    "first": 15000,
+    "second": 15000
+   },
+   "counts": {
+    "seen": 184000,
+    "clicked": 1820,
+    "details": 158,
+    "booked": 29,
+    "showed": 17,
+    "fit": 8,
+    "bought": 1
+   }
+  },
+  {
+   "start": "2026-12-14",
+   "spend": 5625,
+   "fees": 60000,
+   "paid": {
+    "first": 30000,
+    "second": 15000
+   },
+   "counts": {
+    "seen": 191000,
+    "clicked": 1930,
+    "details": 174,
+    "booked": 32,
+    "showed": 20,
+    "fit": 9,
+    "bought": 2
+   }
+  }
+ ],
+ "ads": {
+  "window": "23 November to 20 December 2026",
+  "weeks": 4,
+  "rows": [
+   {
+    "name": "Ad 1: Five open home mistakes",
+    "audience": "new",
+    "spend": 10000,
+    "clicks": 5000,
+    "details": 500,
+    "booked": 50,
+    "showed": 22,
+    "fit": 5,
+    "bought": 1
+   },
+   {
+    "name": "Ad 2: The night before the auction",
+    "audience": "new",
+    "spend": 10000,
+    "clicks": 2000,
+    "details": 125,
+    "booked": 50,
+    "showed": 38,
+    "fit": 20,
+    "bought": 4
+   },
+   {
+    "name": "Retargeting: Book your buying plan call",
+    "audience": "warm",
+    "spend": 2000,
+    "clicks": 400,
+    "details": 34,
+    "booked": 13,
+    "showed": 10,
+    "fit": 5,
+    "bought": 1
+   },
+   {
+    "name": "Ad 3: Meet Tess",
+    "audience": "new",
+    "spend": 500,
+    "clicks": 100,
+    "details": 3,
+    "booked": 0,
+    "showed": 0,
+    "fit": 0,
+    "bought": 0
+   }
+  ]
+ },
+ "speedToLead": {
+  "medianMinutes": 47,
+  "targetMinutes": 5,
+  "withinTarget": 0.22
+ },
+ "content": {
+  "window": "23 November to 20 December 2026",
+  "rows": [
+   {
+    "name": "What a buyer’s agent does all week",
+    "platform": "Instagram",
+    "views": 18400,
+    "savesShares": 612,
+    "leads": 7
+   },
+   {
+    "name": "Reading a contract before auction day",
+    "platform": "YouTube",
+    "views": 3900,
+    "savesShares": 88,
+    "leads": 5
+   },
+   {
+    "name": "What to ask at an open home",
+    "platform": "Instagram",
+    "views": 26100,
+    "savesShares": 240,
+    "leads": 1
+   }
+  ]
+ },
+ "sources": [
+  {
+   "tool": "Meta Ads Manager",
+   "gives": "Spend, views and clicks",
+   "status": "example"
+  },
+  {
+   "tool": "HubSpot",
+   "gives": "Leads, calls, right fit, signed clients and payments",
+   "status": "example"
+  },
+  {
+   "tool": "Metricool (optional)",
+   "gives": "Views and saves on unpaid posts",
+   "status": "example"
+  }
+ ],
+ "notes": [
+  "Wattlebird Buyers Agency is made up. The fee, the results and the ads are invented for this example.",
+  "The fee is $30,000: half when a client signs, half when they buy a home. The work costs about $15,000, so gross profit is $15,000. The most Wattlebird will pay to win a client is $5,000 all up, and half of that is people, so $2,500 is left for ads.",
+  "Targets are ones the business set for itself. They are not industry averages.",
+  "Each week counts what happened that week. Someone who clicked in one week may book in the next, so read four weeks or more before you change anything."
+ ]
+}

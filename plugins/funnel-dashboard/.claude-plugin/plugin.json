@@ -1,0 +1,8 @@
+{
+  "name": "funnel-dashboard",
+  "version": "1.0.0",
+  "description": "Build a dashboard that follows people from your Meta ad to becoming a customer, shows the step losing the most, and tells you which ads bring customers.",
+  "author": { "name": "Mark Kentwell" },
+  "license": "MIT",
+  "keywords": ["funnel", "dashboard", "meta-ads", "hubspot", "crm", "lead-generation"]
+}

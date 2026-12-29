@@ -1,0 +1,8 @@
+{
+  "name": "meta-ads-kit",
+  "version": "1.0.0",
+  "description": "Set up, script, score, shoot and edit your own Meta video ads with Claude, before you spend a dollar on them.",
+  "author": { "name": "Mark Kentwell" },
+  "license": "MIT",
+  "keywords": ["meta-ads", "facebook-ads", "instagram-ads", "ad-script", "video"]
+}

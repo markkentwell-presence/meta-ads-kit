@@ -1,0 +1,19 @@
+{
+  "name": "meta-ads-kit",
+  "description": "Make your own Meta video ads with Claude, and see what they bring in.",
+  "owner": {
+    "name": "Mark Kentwell"
+  },
+  "plugins": [
+    {
+      "name": "meta-ads-kit",
+      "source": "./plugins/meta-ads-kit",
+      "description": "Five skills: ad-setup, ad-script, ad-score, ad-shoot, ad-edit."
+    },
+    {
+      "name": "funnel-dashboard",
+      "source": "./plugins/funnel-dashboard",
+      "description": "A short interview, then a dashboard that shows where your funnel leaks and which ads bring clients."
+    }
+  ]
+}
